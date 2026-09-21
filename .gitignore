@@ -21,3 +21,6 @@ Release/
 *.tmp
 *.swp
 *~
+
+# Ignore nested repository folder
+DAA/
