@@ -1,0 +1,23 @@
+# Compiled object files
+*.o
+*.obj
+*.out
+*.exe
+
+# Build directories
+bin/
+build/
+Debug/
+Release/
+
+# Editor files
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
